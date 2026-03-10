@@ -5,7 +5,7 @@
 
 // // https://vitejs.dev/config/
 // export default defineConfig(({ mode }) => ({
-//   base: "/",
+//   base: "/fhpi-lndng-gh/",
 //   server: {
 //     host: "::",
 //     port: 8080,
